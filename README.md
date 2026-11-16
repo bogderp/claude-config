@@ -21,7 +21,11 @@ git clone git@github.com:bogderp/claude-config.git ~/.claude   # or merge into a
 ~/.claude/bootstrap.sh
 ```
 
-`bootstrap.sh` installs `rtk`, `jq` and `gitleaks`, re-clones the third-party
+On Windows, run it from Git Bash; `~/.claude` usually exists already, so adopt it in place:
+`cd ~/.claude && git init && git remote add origin <url> && git fetch && git checkout -f main`.
+
+`bootstrap.sh` installs `rtk`, `jq` and `gitleaks` (brew, or winget + rtk's release zip on
+Windows), re-clones the third-party
 Greptile skills, and enables the pre-commit hook (gitleaks plus an optional
 `CLAUDE_CONFIG_BLOCKLIST` regex of words that must never be committed).
 

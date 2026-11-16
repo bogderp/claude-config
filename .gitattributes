@@ -1,0 +1,5 @@
+# LF everywhere: these files are sourced by bash/zsh, which choke on CRLF (Git for Windows
+# defaults to core.autocrlf=true).
+* text=auto eol=lf
+*.ttf binary
+*.png binary

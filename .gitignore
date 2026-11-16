@@ -4,6 +4,7 @@
 /*
 
 !/.gitignore
+!/.gitattributes
 !/.githooks/
 !/README.md
 !/bootstrap.sh
