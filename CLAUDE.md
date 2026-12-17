@@ -6,6 +6,12 @@ Before any Agent/Task spawn, follow the `delegating-economically` skill (rungs +
 ## Parallel workers
 When running 2+ subagents at once, follow the `orchestrating-workers` skill: independent pieces only, 3–5 workers, file ownership on `.handoff/board.md`, peers message each other (`SendMessage`) only with findings that change a peer's task, conflicts and plan changes go to the lead.
 
+## Leading long builds
+When leading work across sessions, follow the `leading-long-builds` skill. Always:
+- Never block on workers or CI; act on notifications. Verify worker claims before relaying them.
+- Push to auto-deploy branches only with explicit human OK for that bundle; always name the remote.
+- Gating tests never depend on machine speed: no sleeps or deadlines, no raised timeouts to get green.
+
 # Code Comments — keep them short
 
 Comments explain **why**, never what the code already says. Default to none.

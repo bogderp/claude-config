@@ -20,6 +20,7 @@
 /skills/*
 !/skills/delegating-economically/
 !/skills/orchestrating-workers/
+!/skills/leading-long-builds/
 
 .DS_Store
 __pycache__/

@@ -1,4 +1,5 @@
 {
+  "cleanupPeriodDays": 180,
   "env": {
     "ENABLE_TOOL_SEARCH": "true",
     "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5-5"
@@ -7,6 +8,7 @@
     "commit": "",
     "pr": ""
   },
+  "includeCoAuthoredBy": false,
   "permissions": {
     "allow": [
       "Read(.planning/*)",
@@ -22,6 +24,7 @@
     ],
     "defaultMode": "auto"
   },
+  "model": "opus[1m]",
   "hooks": {
     "PreToolUse": [
       {
@@ -76,6 +79,7 @@
       }
     ]
   },
+  "enableWorkflows": true,
   "statusLine": {
     "type": "command",
     "command": "bash \"$HOME/.claude/hooks/statusline.sh\""
@@ -83,13 +87,14 @@
   "enabledPlugins": {
     "figma@claude-plugins-official": true,
     "frontend-design@claude-plugins-official": true,
-    "serena@claude-plugins-official": false,
-    "code-review@claude-plugins-official": false,
+    "serena@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
     "ralph-loop@claude-plugins-official": false,
     "atlassian@claude-plugins-official": false,
     "posthog@posthog": true,
     "superpowers@claude-plugins-official": true,
-    "mattpocock-skills@claude-plugins-official": true
+    "mattpocock-skills@claude-plugins-official": true,
+    "swift-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "posthog": {
@@ -104,9 +109,5 @@
   "theme": "dark-daltonized",
   "autoCompactEnabled": true,
   "agentPushNotifEnabled": true,
-  "skipAutoPermissionPrompt": true,
-  "model": "opus[1m]",
-  "cleanupPeriodDays": 180,
-  "includeCoAuthoredBy": false,
-  "enableWorkflows": true
+  "skipAutoPermissionPrompt": true
 }

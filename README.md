@@ -13,6 +13,7 @@ below; transcripts, memory, history and caches are never committed.
 | `hooks/statusline.sh` | Statusline: model, current task, directory, context bar |
 | `skills/delegating-economically/` | Skill the economy hook enforces, plus the usage-audit scripts behind it |
 | `skills/orchestrating-workers/` | Running parallel subagents: when to fan out, roles, file ownership, peer messaging rules |
+| `skills/leading-long-builds/` | Leading a multi-session build: staying in turn, deploy gates, speed-independent tests, handoff |
 
 ## Install
 
